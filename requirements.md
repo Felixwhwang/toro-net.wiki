@@ -35,22 +35,27 @@ Security    	|	2	|	3	|	3	|	3	|	5	|	3
 Complexity	|	3	|	0	|	3	|	3	|	4	|	2
 AVERAGE	        |    2.86	|	2.86	|	3.21	|	2.86	|	4.14	|	3.29
 
+### Frontend Team
+
 ![group evaluation](https://user-images.githubusercontent.com/25971844/30355398-0b12fa38-97e8-11e7-9a0d-1f4fa662f831.png)
+
+### Backend Team
+
 ![group evaluation](https://user-images.githubusercontent.com/25727577/30450761-c4cd82ea-9946-11e7-81a3-ce73dc19575a.png)
 
+### DeOps Team
 
 ### Frontend Selection
 
 The class voted to make a section between the three frontend tools: (a) Angular, (b) VueJS, and (c) ReactJS.  
 
-Technology | 1st | 2nd | 3rd
---- | --- | --- | --- |
-Angular | 9 | 12 | 5 | 
-VueJS   | 14 | 8 | 6 |
-ReactJS | 5 | 6 | 15 |
-mtheeb only vote for VueJs
-juancleon vote for VueJs
-End at JieliChen268
+Technology | 1st | 2nd | 3rd | Total |
+--- | --- | --- | --- | --- |
+Angular | 9 | 13 | 5 | 58 |
+VueJS   | 15 | 8 | 6 | 67 |
+ReactJS | 5 | 6 | 16 | 43 |
+
+Total is counted as 1st place gets 3 points, 2nd place gets 2 points, and 3rd place gets 1 point.
 
 ## Conclusion
 
@@ -69,23 +74,21 @@ We've unanimously decided that `Github` is to tool of choice for configuration m
 
 ### Login Part
 
+![](https://github.com/Felixwhwang/toro-net/blob/master/Login.png)
+
 - Username shall be email only.
 
-- Captcha Code shall be applied.
+- Capcha Code shall be applied.
 
 - "Remeber Me" shall remember both username and password for same device of current user.
 
 - Application shall allow user to login with other(Google, Twitter) account.
 
-Success -> login to Toro Board
-
-Fail -> Invalid Username or Password
-
 - Application shall have a footer for privacy, about, contact, home, etc.
 
 ### Sign up Part
 
-- Emaill address shall be "X@X.X".
+- Emaill address shall be valid.
 
 - Password shall be at least one upcase letter, one lowcase letter, one number, minimum 8 characters and maximum 20.
 
@@ -104,9 +107,4 @@ Fail -> Invalid Username or Password
 - Application shall ask email to send reset link.
 
 - Application shall ask name and birthday follow by one security question to display user's email if user forget both.
-
-
-
-
-
 
