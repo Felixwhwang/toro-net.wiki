@@ -74,7 +74,7 @@ We've unanimously decided that `Github` is to tool of choice for configuration m
 
 ### Login Part
 
-![](https://github.com/Felixwhwang/toro-net/blob/master/Login.png)
+![](https://github.com/Felixwhwang/csc583-fall-2017/blob/master/Login.png)
 
 - Username shall be email only.
 
@@ -87,6 +87,8 @@ We've unanimously decided that `Github` is to tool of choice for configuration m
 - Application shall have a footer for privacy, about, contact, home, etc.
 
 ### Sign up Part
+
+![](https://github.com/Felixwhwang/csc583-fall-2017/blob/master/Sign%20Up.png)
 
 - Emaill address shall be valid.
 
@@ -104,7 +106,8 @@ We've unanimously decided that `Github` is to tool of choice for configuration m
 
 ### Forget Password Part
 
+![](https://github.com/Felixwhwang/csc583-fall-2017/blob/master/forgetpassword.png)
+
 - Application shall ask email to send reset link.
 
 - Application shall ask name and birthday follow by one security question to display user's email if user forget both.
-
