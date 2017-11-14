@@ -1,5 +1,7 @@
 Welcome to the toro-net wiki!
 
+- DevOps Analysis & Deployment
+  - [Evaluation](DevOps-Analysis-&-Deployment)
 - Architecture
 - Requirements
   - [Non-Functional Requirements](non-functional-requirements)
