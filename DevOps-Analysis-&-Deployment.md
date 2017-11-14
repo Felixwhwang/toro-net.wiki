@@ -1,18 +1,18 @@
 ### Scoring
 We rate nine metrics of each cloud environment on a scale of 0 to 5, where 0 is worst and 5 is best.
 
-Environment | AWS | Heroku | Azure
---- | --- | --- | --- |
-Support | 4.5 | 4.0 | 4.0 |
-Features | 4.0 | 5.0 | 4.0 |
-Security | 5.0 | 4.5 | 4.0 |
-Value | 4.5 | 4.5 | 3.5 |
-DB style | 3.5 | 3.5 | 2.5 |
-Storage type | 3.0 | 4.0 | 2.5 |
-Deployment | 4.0 | 4.0 | 4.0 |
-Migration | 4.5 | 4.5 | 3.0 |
-Usability | 4.0 | 5.0 | 3.0 |
-Average | 4.1 | 4.4 | 3.9 |
+Environment | AWS | Heroku | Azure | Google App Engine | IBM Cloud |
+--- | --- | --- | --- | --- | --- |
+Support | 4.5 | 4.0 | 4.0 | 3.0 | 2.5 |
+Features | 4.0 | 5.0 | 4.0 | 5.0 | 3.5 |
+Security | 5.0 | 4.5 | 4.0 | 5.0 | 3.0 |
+Value | 4.5 | 4.5 | 3.5 | 4.0 | 3.0 |
+DB style | 3.5 | 3.5 | 2.5 | 4.0 | 4.0 |
+Storage type | 3.0 | 4.0 | 2.5 | 4.0 | 3.0 |
+Deployment | 4.0 | 4.0 | 4.0 | 4.0 | 3.5 |
+Migration | 4.5 | 4.5 | 3.0 | 4.0 | 3.0 |
+Usability | 4.0 | 5.0 | 3.0 | 3.5 | 3.0 |
+Average | 4.1 | 4.4 | 3.9 | 4.1 | 3.2 |
 
 ### AWS Evaluation
 Amazon Web Services provides a highly reliable, scalable, low-cost infrastructure platform in the cloud that powers hundreds of thousands of businesses in many countries around the world.
@@ -29,6 +29,5 @@ Amazon Web Services provides a highly reliable, scalable, low-cost infrastructur
 
 ### Azure Evaluation
 Azure has a huge support from Microsoft and its community. In addition to that Azure has data centers pretty much all over the world and you can get the majority of services in any of them. There are many features for Azure. First, it has a strong support from Microsoft. Second Microsoft Azure has a strong focus on security. Third, Microsoft Azure cloud offers high availability and redundancy in data centers on a global scale (with approximately only 4.38 hours of downtime per year). SQL Azure provides data services in the cloud based on SQL Server; and .NET Services offer distributed infrastructure services to cloud-based and local applications.
-
 
 
