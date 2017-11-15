@@ -1,18 +1,18 @@
 ### Scoring
 We rate nine metrics of each cloud environment on a scale of 0 to 5, where 0 is worst and 5 is best.
 
-Environment | AWS | Heroku | Azure | Google App Engine | IBM Cloud |
---- | --- | --- | --- | --- | --- |
-Support | 4.5 | 4.0 | 4.0 | 3.0 | 2.5 |
-Features | 4.0 | 5.0 | 4.0 | 5.0 | 3.5 |
-Security | 5.0 | 4.5 | 4.0 | 5.0 | 3.0 |
-Value | 4.5 | 4.5 | 3.5 | 4.0 | 3.0 |
-DB style | 3.5 | 3.5 | 2.5 | 4.0 | 4.0 |
-Storage type | 3.0 | 4.0 | 2.5 | 4.0 | 3.0 |
-Deployment | 4.0 | 4.0 | 4.0 | 4.0 | 3.5 |
-Migration | 4.5 | 4.5 | 3.0 | 4.0 | 3.0 |
-Usability | 4.0 | 5.0 | 3.0 | 3.5 | 3.0 |
-Average | 4.1 | 4.4 | 3.9 | 4.1 | 3.2 |
+Environment | AWS | Heroku | Azure | Google App Engine | IBM Cloud | Digital Ocean |
+--- | --- | --- | --- | --- | --- | --- |
+Support | 4.5 | 4.0 | 4.0 | 3.0 | 2.5 | 3.8 |
+Features | 4.0 | 5.0 | 4.0 | 5.0 | 3.5 | 4.0 |
+Security | 5.0 | 4.5 | 4.0 | 5.0 | 3.0 | 4.0 |
+Value | 4.5 | 4.5 | 3.5 | 4.0 | 3.0 | 2.5 |
+DB style | 3.5 | 3.5 | 2.5 | 4.0 | 4.0 | 3.5 |
+Storage type | 3.0 | 4.0 | 2.5 | 4.0 | 3.0 | 2.5 |
+Deployment | 4.0 | 4.0 | 4.0 | 4.0 | 3.5 | 3.5 |
+Migration | 4.5 | 4.5 | 3.0 | 4.0 | 3.0 | 4.0 |
+Usability | 4.0 | 5.0 | 3.0 | 3.5 | 3.0 | 3.5 |
+Average | 4.1 | 4.4 | 3.9 | 4.1 | 3.2 | 3.5 |
 
 ### AWS Evaluation
 Amazon Web Services provides a highly reliable, scalable, low-cost infrastructure platform in the cloud that powers hundreds of thousands of businesses in many countries around the world.
@@ -36,3 +36,10 @@ Azure has a huge support from Microsoft and its community. In addition to that A
 
 ### IBM Cloud Evaluation
 Although BlueMix is supported by IT giant like IBM but it does not support as much feature as AWS or AZURE. BlueMix stability is not good and cloudFoundry offering is more or less dead.
+
+### Digital Ocean
+The main advantage of Digital ocean is that it has multiple location all over the world and one of its datacenter is in San Francisco. So Better bandwidth and speed.
+It has better backup facility, Easy access control panel and better DDos protection.
+Easy upgrades.
+Cost wise could be bit expensive but they have better infrastructure if you are comfortable with Linux OS you can opt for them if you need a support
+to handle vps then can opt for other option.
